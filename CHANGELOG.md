@@ -1,5 +1,12 @@
 # Versions
 
+## v261212 — Combats et cadeaux Melqart (12 décembre 2026)
+
+- Plan, journal des gains : nouveau type « Cadeau Melqart (tours) ». Indiquez le nombre de tours offerts : ils sont convertis en écus avec la valeur d’un tour au moment de la saisie (pillage selon votre gain moyen par victoire et vos défaites, plus la production d’un tour), et la valeur utilisée reste notée avec le gain. Ces tours comptent avec les cadeaux Melqart dans la comparaison au Plan, et les réglages du Plan indiquent ce que vaut un tour pour vous.
+- Conseils : le smiley « okay » s’écrit « :okay: » ; l’astuce « Les liens de la Place Publique ne marchent pas ? » est retirée, ces adresses n’existent plus.
+- Bilan, « Combats et pillages » : « Remplir en collant une page du jeu ». Copiez le bloc « Combats militaires » du jeu et collez-le : le Registre remplit le nombre de combats, les combats gagnés et le total d’écus volés (les combats perdus et le pourcentage restent calculés par le Bilan), avec aperçu et « Annuler ».
+- Bilan, « Combats et pillages » : deux courbes à partir de vos relevés, « Écus volés par victoire » et « Pourcentage de victoires ». Trait plein : depuis le début, comme le jeu l’affiche ; pointillés : entre deux relevés, pour voir un changement récent.
+
 ## v261128 — Coller depuis le jeu (28 novembre 2026)
 
 - Équipes : la liste en bas de la grille montre maintenant chaque joueur qui partage, avec son équipe. Vous pouvez mettre n’importe lequel dans une autre équipe, aussi s’il en a déjà une (quand des joueurs changent d’équipe pour quelques jours) : il compte alors dans cette équipe, d’après sa carte partagée, dans votre grille et celle de vos coéquipiers, jusqu’à ce que vous remettiez « Son équipe ». Un joueur dont la demande n’est pas encore acceptée par le chef y apparaît aussi, avec « demande en attente », et peut être placé.
