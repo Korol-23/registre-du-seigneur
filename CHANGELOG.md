@@ -1,5 +1,10 @@
 # Versions
 
+## v261220 — Ce que rapporte chaque achat (20 décembre 2026)
+
+- Plan : nouvelle partie « Ce que rapporte chaque achat », sous l’ordre des achats. Pour chaque achat, les points de classement gagnés en attaque, en défense et au total : « Seul » (cet achat fait seul aujourd’hui, avec les points par million d’écus pour comparer) ou « Cumulé » (tous les achats jusqu’à cette ligne, dans l’ordre du Plan, avec les points obtenus). Sur téléphone, chaque achat s’affiche en petite fiche.
+- Plan, « Mes objectifs » : le bouton « Ajouter un objectif » est juste sous la liste des objectifs, avant le détail des coûts.
+
 ## v261212 — Combats et cadeaux Melqart (12 décembre 2026)
 
 - Plan, journal des gains : nouveau type « Cadeau Melqart (tours) ». Indiquez le nombre de tours offerts : ils sont convertis en écus avec la valeur d’un tour au moment de la saisie (pillage selon votre gain moyen par victoire et vos défaites, plus la production d’un tour), et la valeur utilisée reste notée avec le gain. Ces tours comptent avec les cadeaux Melqart dans la comparaison au Plan, et les réglages du Plan indiquent ce que vaut un tour pour vous.
